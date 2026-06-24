@@ -16,19 +16,6 @@
 
 
 
-### How It Works
-User App (Android/Web)
-↓
-Firebase Auth + Firestore
-↓
-Cloudflare Workers (algo engine)
-↙              ↘
-AWS EC2 Mumbai    Firebase
-(market data)     (user data)
-↓
-Angel One SmartAPI
-(NSE licensed data)
-
 ---
 
 ## ⚙️ CI/CD Pipeline
